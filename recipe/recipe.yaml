@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: flash-linear-attention
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/flash-linear-attention/flash_linear_attention-${{ version }}.tar.gz
-  sha256: 4110ff0f94ca54b76fc5499f0c169f5cbd44738d875e0199adc3a11ab0e241fa
+  sha256: 8b5295094ee236a2790bacbe27928f15096db2bbb8f8f001cc0991cea107d773
 
 build:
   number: 0
